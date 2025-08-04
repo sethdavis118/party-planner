@@ -78,7 +78,6 @@ function EventDetails() {
   $h3.textContent = `${selectedEvent.name} #${selectedEvent.id}`;
 
   const parsedDate = selectedEvent.date.substring(0, 10);
-  console.log(parsedDate);
   $pDate.textContent = parsedDate;
 
   $address.textContent = selectedEvent.location;
